@@ -1,6 +1,8 @@
 # From Data to Insight: AI Job Market Analysis
 
-**CSC 216 | Programming with Python | Course Project**
+## Project Dashboard
+
+![Dashboard](dashboard.png)
 
 ## Purpose
 We analyze real job postings from the United Kingdom and the United States to compare
@@ -18,9 +20,6 @@ and the United States?
 Students and career advisors choosing a career path. The findings can help them decide
 which skills and job categories to focus on.
 
-## Project Dashboard
-
-![Dashboard](dashboard.png)
 
 ## Dataset
 - **Title:** AI Job Market 2026: Automation vs Traditional Role
