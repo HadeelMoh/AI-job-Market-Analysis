@@ -18,6 +18,10 @@ and the United States?
 Students and career advisors choosing a career path. The findings can help them decide
 which skills and job categories to focus on.
 
+## Project Dashboard
+
+![Dashboard](dashboard.png)
+
 ## Dataset
 - **Title:** AI Job Market 2026: Automation vs Traditional Role
 - **Publisher:** Maria Aqdas (Kaggle)
