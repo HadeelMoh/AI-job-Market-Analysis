@@ -2,7 +2,7 @@
 
 ## Project Dashboard
 
-![Dashboard](dashboard.png)
+![Dashboard]("C:\Users\Hanoof\Downloads\dashboard.png")
 
 ## Purpose
 We analyze real job postings from the United Kingdom and the United States to compare
